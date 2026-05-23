@@ -1,0 +1,18 @@
+{
+  "name": "safepass-tokenizer",
+  "version": "1.0.0",
+  "description": "Microservicio generador y validador de tokens OTP de 6 dígitos",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pg": "^8.11.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
